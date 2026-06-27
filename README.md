@@ -34,6 +34,8 @@ A curated list of awesome decompilation resources and projects.
 
  * [A Human-Centric Approach For Binary Code Decompilation](https://bonndoc.ulb.uni-bonn.de/xmlui/handle/20.500.11811/7517)
 
+ * [Decomp Academy](https://decomp-academy.dev) — interactive course on matching decompilation: read GameCube (PowerPC) assembly and rewrite it into byte-matching C, graded by the original compiler
+
 ## Compilers
 
  * [Compilers: Principles, Techniques, and Tools](https://www.amazon.com/dp/0321486811)
